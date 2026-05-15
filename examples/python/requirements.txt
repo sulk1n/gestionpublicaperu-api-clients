@@ -1,0 +1,3 @@
+httpx>=0.27
+polars>=1.0
+xlsxwriter>=3.2
